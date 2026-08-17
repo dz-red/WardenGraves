@@ -1,0 +1,12 @@
+name: WardenGraves
+version: '1.0'
+main: fun.wardensmp.graves.WardenGraves
+api-version: '1.21'
+commands:
+  graves:
+    description: Управление могилами
+    usage: /graves on|off|status
+    permission: wardengraves.admin
+permissions:
+  wardengraves.admin:
+    default: op

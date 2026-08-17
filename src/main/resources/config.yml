@@ -1,0 +1,4 @@
+# WardenGraves
+active: true               # система могил вкл (для ВСЕХ). при вкл — keepInventory выключается
+grave-duration-ticks: 24000  # 20 минут до деспавна
+exp-tax-levels: 5            # налог на смерть в уровнях
